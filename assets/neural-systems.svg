@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" role="img" aria-labelledby="t d">
+<title id="t">Neural systems research diagram</title><desc id="d">Illustrative multilayer neural network with input, hidden and output nodes and annotated mathematical notation.</desc>
+<defs><linearGradient id="g" x2="1"><stop stop-color="#55D6CF"/><stop offset="1" stop-color="#8BA8FF"/></linearGradient></defs>
+<rect width="1200" height="580" rx="24" fill="#07111A"/>
+<g fill="#8FA8B7" font-family="monospace" font-size="17" letter-spacing="3"><text x="60" y="58">FIG 01 / REPRESENTATIONAL LEARNING</text><text x="60" y="530">INPUT</text><text x="500" y="530">LATENT REPRESENTATION</text><text x="1020" y="530">OUTPUT</text></g>
+<g stroke="url(#g)" stroke-width="1.5" opacity=".35">
+<path d="M120 155L410 100M120 155L410 220M120 155L410 340M120 155L410 460M120 290L410 100M120 290L410 220M120 290L410 340M120 290L410 460M120 425L410 100M120 425L410 220M120 425L410 340M120 425L410 460"/>
+<path d="M410 100L700 150M410 100L700 290M410 100L700 430M410 220L700 150M410 220L700 290M410 220L700 430M410 340L700 150M410 340L700 290M410 340L700 430M410 460L700 150M410 460L700 290M410 460L700 430"/>
+<path d="M700 150L1030 220M700 150L1030 360M700 290L1030 220M700 290L1030 360M700 430L1030 220M700 430L1030 360"/>
+</g>
+<g fill="#0E2835" stroke="#5EDBD3" stroke-width="3"><circle cx="120" cy="155" r="24"/><circle cx="120" cy="290" r="24"/><circle cx="120" cy="425" r="24"/></g>
+<g fill="#102A3D" stroke="#8BA8FF" stroke-width="3"><circle cx="410" cy="100" r="25"/><circle cx="410" cy="220" r="25"/><circle cx="410" cy="340" r="25"/><circle cx="410" cy="460" r="25"/><circle cx="700" cy="150" r="25"/><circle cx="700" cy="290" r="25"/><circle cx="700" cy="430" r="25"/></g>
+<g fill="#163A45" stroke="#5EDBD3" stroke-width="3"><circle cx="1030" cy="220" r="26"/><circle cx="1030" cy="360" r="26"/></g>
+<g fill="#F3FAFB" font-family="monospace" font-size="19" text-anchor="middle"><text x="120" y="162">x₁</text><text x="120" y="297">x₂</text><text x="120" y="432">xₙ</text><text x="410" y="107">h₁</text><text x="410" y="227">h₂</text><text x="410" y="347">h₃</text><text x="410" y="467">hₙ</text><text x="700" y="157">z₁</text><text x="700" y="297">z₂</text><text x="700" y="437">zₖ</text><text x="1030" y="227">ŷ₁</text><text x="1030" y="367">ŷₘ</text></g>
+<g fill="#B9C9D5" font-family="monospace" font-size="18"><text x="60" y="92">x ∈ ℝⁿ</text><text x="390" y="70">W₁, b₁</text><text x="680" y="110">W₂, b₂</text><text x="1010" y="165">f(x; θ)</text></g>
+<path d="M60 485H1140" stroke="#274655" stroke-width="1"/>
+<text x="60" y="505" fill="#9DB5C2" font-family="monospace" font-size="15">ILLUSTRATIVE CONCEPT · NOT A CLAIM OF A DEPLOYED MODEL ARCHITECTURE</text>
+</svg>
