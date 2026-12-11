@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" role="img" aria-labelledby="t d">
+<title id="t">ZERO AI Lab research atlas</title><desc id="d">A scientific research atlas combining a neural network, mandala-inspired geometry, orbital paths and Devanagari typography.</desc>
+<defs>
+ <radialGradient id="bg"><stop stop-color="#102A38"/><stop offset=".55" stop-color="#07121C"/><stop offset="1" stop-color="#03070C"/></radialGradient>
+ <linearGradient id="line" x2="1" y2="1"><stop stop-color="#7DE3E0"/><stop offset=".55" stop-color="#65A9FF"/><stop offset="1" stop-color="#B6A1FF"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1600" height="760" rx="28" fill="url(#bg)"/>
+<g opacity=".14" stroke="#8BBBCB" stroke-width="1"><path d="M0 95H1600M0 190H1600M0 285H1600M0 380H1600M0 475H1600M0 570H1600M0 665H1600"/><path d="M100 0V760M300 0V760M500 0V760M700 0V760M900 0V760M1100 0V760M1300 0V760M1500 0V760"/></g>
+<g transform="translate(1190 370)" fill="none" stroke="url(#line)" opacity=".42">
+ <circle r="260" stroke-width="1.4"/><circle r="220"/><circle r="180"/><circle r="140"/><circle r="100"/><circle r="60"/>
+ <path d="M0-260L0 260M-260 0H260M-184-184L184 184M184-184L-184 184M-225-130L225 130M225-130L-225 130"/>
+ <path d="M0-260Q260 0 0 260Q-260 0 0-260ZM-184-184Q184-184 184 184Q-184 184-184-184Z"/>
+ <path d="M0-220Q220 0 0 220Q-220 0 0-220ZM-140-140Q140-140 140 140Q-140 140-140-140Z"/>
+</g>
+<g stroke="url(#line)" stroke-width="2" opacity=".75" fill="none">
+ <path d="M850 145L1030 230L1190 145L1360 250L1470 170M850 145L900 350L1040 470L1190 370L1360 490L1470 170"/>
+ <path d="M900 350L1030 230L1040 470L1360 250L1360 490"/>
+ <path d="M1030 230L1190 370L1190 145M1040 470L1190 370L1470 560"/>
+</g>
+<g fill="#B9F6F0" filter="url(#glow)"><circle cx="850" cy="145" r="6"/><circle cx="1030" cy="230" r="7"/><circle cx="1190" cy="145" r="6"/><circle cx="1360" cy="250" r="7"/><circle cx="1470" cy="170" r="6"/><circle cx="900" cy="350" r="6"/><circle cx="1040" cy="470" r="7"/><circle cx="1190" cy="370" r="8"/><circle cx="1360" cy="490" r="6"/><circle cx="1470" cy="560" r="6"/></g>
+<g transform="translate(95 125)">
+ <text x="0" y="0" fill="#83DCD8" font-family="monospace" font-size="22" letter-spacing="8">INDEPENDENT RESEARCH / NEPAL</text>
+ <text x="0" y="130" fill="#F4F8FA" font-family="Arial,sans-serif" font-size="100" font-weight="700" letter-spacing="5">ZERO</text>
+ <text x="0" y="205" fill="#F4F8FA" font-family="Arial,sans-serif" font-size="56" font-weight="300" letter-spacing="11">AI LAB</text>
+ <path d="M0 245H570" stroke="#69D6D2" stroke-width="2" opacity=".8"/>
+ <text x="0" y="300" fill="#C9D8E4" font-family="Arial,sans-serif" font-size="28">Intelligence, from first principles.</text>
+ <text x="0" y="370" fill="#D3E4E9" font-family="Noto Sans Devanagari, sans-serif" font-size="34">प्रज्ञा · विज्ञान · अनुसन्धान</text>
+ <text x="0" y="430" fill="#89A6B5" font-family="monospace" font-size="17" letter-spacing="4">LANGUAGE  /  SYSTEMS  /  EARTH  /  LIFE</text>
+</g>
+<g fill="#7FA6B8" font-family="monospace" font-size="15" letter-spacing="2"><text x="95" y="700">27.7172° N  /  85.3240° E</text><text x="1280" y="700">EST. INQUIRY · OPEN RESEARCH</text></g>
+</svg>
