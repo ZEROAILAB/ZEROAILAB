@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="t d">
+<title id="t">Knowledge, inquiry and contemplative traditions</title>
+<desc id="d">An original geometric wheel inspired by manuscript diagrams, Himalayan sky maps and contemplative architecture, with Devanagari and Sanskrit terms.</desc>
+<defs><radialGradient id="bg"><stop stop-color="#152B35"/><stop offset="1" stop-color="#071018"/></radialGradient><linearGradient id="gold"><stop stop-color="#B99A61"/><stop offset="1" stop-color="#E4D0A0"/></linearGradient></defs>
+<rect width="1200" height="620" rx="24" fill="url(#bg)"/>
+<g transform="translate(340 310)" fill="none" stroke="url(#gold)" opacity=".8">
+<circle r="230" stroke-width="2"/><circle r="205"/><circle r="160"/><circle r="112"/><circle r="65"/>
+<path d="M0-230V230M-230 0H230M-163-163L163 163M163-163L-163 163M-212-88L212 88M212-88L-212 88"/>
+<path d="M0-230Q230 0 0 230Q-230 0 0-230ZM-163-163Q163-163 163 163Q-163 163-163-163Z"/>
+<path d="M0-160L112 0L0 160L-112 0Z M-112-112L112 112M112-112L-112 112"/>
+</g>
+<g fill="#F0E2C2" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif"><text x="340" y="300" font-size="52">शून्य</text><text x="340" y="348" font-size="21">अन्वेषणम्</text></g>
+<g fill="#F3F6F7" font-family="Arial,sans-serif"><text x="680" y="170" font-size="36" font-weight="bold">KNOWLEDGE AS INQUIRY</text><text x="680" y="220" font-size="22" fill="#B8C8CF">A meeting of rigorous method and deep attention.</text></g>
+<g fill="#E4D0A0" font-family="Noto Sans Devanagari, sans-serif" font-size="32"><text x="680" y="310">प्रज्ञा · करुणा</text><text x="680" y="365">विज्ञान · विवेक</text></g>
+<g fill="#A3B7C1" font-family="monospace" font-size="15"><text x="680" y="445">PRAJÑĀ / WISDOM</text><text x="680" y="475">KARUṆĀ / COMPASSION</text><text x="680" y="505">VICĀRA / INQUIRY</text><text x="680" y="565">VISUAL METAPHOR · NOT A RELIGIOUS OR HISTORICAL RECONSTRUCTION</text></g>
+</svg>
