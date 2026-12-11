@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="t d">
+<title id="t">ZERO AI Lab research architecture map</title><desc id="d">Conceptual map connecting language intelligence, agentic systems, Earth and knowledge systems, and intelligent interaction through shared research infrastructure.</desc>
+<defs><linearGradient id="g" x2="1"><stop stop-color="#5EDBD3"/><stop offset="1" stop-color="#9C9AFF"/></linearGradient></defs>
+<rect width="1200" height="650" rx="24" fill="#07111A"/>
+<g fill="#87A3B3" font-family="monospace" font-size="17" letter-spacing="3"><text x="55" y="55">FIG 03 / RESEARCH PROGRAM MAP</text></g>
+<g stroke="url(#g)" stroke-width="2" fill="none" opacity=".75"><path d="M600 170V245M600 385V445M385 310H270M815 310H930"/><path d="M385 310L600 245L815 310M270 310L600 445L930 310" opacity=".45"/></g>
+<g fill="#0E2634" stroke="#61D9D1" stroke-width="2"><rect x="420" y="90" width="360" height="100" rx="18"/><rect x="70" y="245" width="320" height="130" rx="18"/><rect x="810" y="245" width="320" height="130" rx="18"/><rect x="420" y="445" width="360" height="125" rx="18"/></g>
+<g fill="#F1F7F8" font-family="Arial,sans-serif" text-anchor="middle"><text x="600" y="132" font-size="28" font-weight="bold">ZERO</text><text x="600" y="163" font-size="17">Language intelligence</text><text x="230" y="292" font-size="28" font-weight="bold">GAIA</text><text x="230" y="325" font-size="17">Earth &amp; knowledge systems</text><text x="970" y="292" font-size="28" font-weight="bold">ANIMA</text><text x="970" y="325" font-size="17">Intelligent interaction</text><text x="600" y="493" font-size="24" font-weight="bold">SHARED RESEARCH FABRIC</text><text x="600" y="525" font-size="16">Data · Evaluation · Compute · Open engineering</text></g>
+<g fill="#7FDCD6"><circle cx="600" cy="245" r="7"/><circle cx="385" cy="310" r="7"/><circle cx="815" cy="310" r="7"/><circle cx="600" cy="445" r="7"/></g>
+<text x="55" y="615" fill="#809BAA" font-family="monospace" font-size="14">CONCEPTUAL RESEARCH TAXONOMY · DIRECTIONS ARE NOT CLAIMS OF COMPLETED PRODUCTS</text>
+</svg>
