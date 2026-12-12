@@ -148,6 +148,8 @@ Project maturity varies. Visit each repository for its scope, dependencies and a
 
 ### Language intelligence, AI and developer tooling
 
+The repository index below links to implementation notes and research diagrams where available. Status labels describe the repository contents; they do not imply a model release or validated result.
+
 | Project | Research / engineering focus |
 |---|---|
 | [ZERO-AGENTIC](https://github.com/ZEROAILAB/ZERO-AGENTIC) | Experimental model-directed agent harness, runtime foundations, capability policy and inspectable sessions. |
@@ -156,6 +158,8 @@ Project maturity varies. Visit each repository for its scope, dependencies and a
 | [Nepali NLP Bench](https://github.com/ZEROAILAB/nepali-nlp-bench) | Reproducible evaluation resources for Nepali NLP. |
 | [Nepali OCR](https://github.com/ZEROAILAB/nepali-ocr) | Dataset validation and evaluation utilities for Nepali OCR research. |
 | [Nepali DevKit](https://github.com/ZEROAILAB/nepali-devkit) | Developer toolkit for Nepali-language software. |
+
+Research notes: [lab research handbook](docs/RESEARCH_HANDBOOK.md) · [neural language-model primer](https://github.com/ZEROAILAB/ZERO-1B/blob/main/docs/transformer-primer.md) · [tokenizer design and experiments](https://github.com/ZEROAILAB/zero-nepali-tokenizer/tree/main/docs)
 
 ### Earth, data and knowledge infrastructure
 
