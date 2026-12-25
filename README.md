@@ -7,12 +7,7 @@
   <p><strong>प्रज्ञा · विज्ञान · अनुसन्धान</strong></p>
   <p><em>Prajñā · Vijñāna · Anusandhāna</em></p>
   <p>Wisdom. Scientific inquiry. Research.</p>
-  <p>
-    <img src="https://img.shields.io/badge/ORIGIN-KATHMANDU%2C%20NEPAL-0E7490?style=for-the-badge" alt="Kathmandu Nepal"/>
-    <img src="https://img.shields.io/badge/FOCUS-INTELLIGENCE%20%26%20SYSTEMS-334155?style=for-the-badge" alt="Intelligence and systems"/>
-    <img src="https://img.shields.io/badge/MODE-OPEN%20RESEARCH-64748B?style=for-the-badge" alt="Open research"/>
-  </p>
-  <p><a href="#charter">Charter</a> · <a href="#programs">Programs</a> · <a href="#scientific-lenses">Scientific lenses</a> · <a href="#portfolio">Portfolio</a> · <a href="#method">Method</a> · <a href="#collaboration">Collaborate</a></p>
+  <p><a href="#01--open-research-portfolio">Portfolio</a> · <a href="#02--research-charter">Charter</a> · <a href="#03--research-programs">Programs</a> · <a href="#04--scientific-lenses">Scientific lenses</a> · <a href="#06--research-method">Method</a> · <a href="#09--collaboration">Collaborate</a></p>
 
 </div>
 
@@ -20,9 +15,39 @@
 
 > **A research institution in formation.** ZERO AI LAB is an independent research and engineering initiative based in Kathmandu, Nepal. We build open tools and investigate questions across language intelligence, agentic systems, data infrastructure and the computational sciences.
 
-<p align="center"><img src="assets/research-architecture.svg" alt="ZERO AI Lab conceptual research architecture" width="100%"/></p>
+## 01 / Open research portfolio
 
-## 01 / Research charter {#charter}
+Project maturity varies. Visit each repository for its scope, dependencies and actual implementation status.
+
+### Language intelligence, AI and developer tooling
+
+| Project | Research / engineering focus | Status |
+|---|---|---|
+| ZERO-AGENTIC | Experimental model-directed agent harness, runtime foundations, capability policy and inspectable sessions. | Not public |
+| ZERO Nepali Tokenizer | Tokenization experiments for Nepali and language-model research. | Not public |
+| [ZERO-1B](https://github.com/ZEROAILAB/ZERO-1B) | Early research scaffold for a 1-billion-parameter language model. | Research scaffold |
+| [Nepali NLP Bench](https://github.com/ZEROAILAB/nepali-nlp-bench) | Reproducible evaluation resources for Nepali NLP. | Early development |
+| [Nepali OCR](https://github.com/ZEROAILAB/nepali-ocr) | Dataset validation and evaluation utilities for Nepali OCR research. | Early development |
+| [Nepali DevKit](https://github.com/ZEROAILAB/nepali-devkit) | Developer toolkit for Nepali-language software. | Early development |
+
+### Earth, data and knowledge infrastructure
+
+| Project | Research / engineering focus | Status |
+|---|---|---|
+| [Nepal GeoData](https://github.com/ZEROAILAB/nepal-geodata) | Open geospatial validation tools and GIS workflows for Nepal. | Early development |
+| [Nepal Open Data](https://github.com/ZEROAILAB/nepal-open-data) | Dataset catalogue, validation and discovery tools. | Early development |
+| [Nepal Disaster Data](https://github.com/ZEROAILAB/nepal-disaster-data) | Structured disaster-event data validation and provenance tools. | Early development |
+| [ZERO Nepal Encyclopedia](https://github.com/ZEROAILAB/zero-nepal-encyclopedia) | Foundation for curated, multilingual knowledge about Nepal. | Foundation / design |
+
+### Learning and community infrastructure
+
+| Project | Research / engineering focus | Status |
+|---|---|---|
+| [Nepali Dev Docs](https://github.com/ZEROAILAB/nepali-dev-docs) | Bilingual technical documentation for developers in Nepal. | Community project |
+| [Nepal Offline Learn](https://github.com/ZEROAILAB/nepal-offline-learn) | Offline-first learning tools. | Early development |
+| [Awesome Nepal Dev](https://github.com/ZEROAILAB/awesome-nepal-dev) | Curated directory of Nepal's open-source and developer ecosystem. | Community curated |
+
+## 02 / Research charter
 
 Our central question: **How can intelligent systems become more useful, understandable and accessible across languages, disciplines and communities?**
 
@@ -38,7 +63,7 @@ ZERO AI LAB is an independent research initiative, not a university, accredited 
 - Interdisciplinary curiosity: connect computation, mathematics, life sciences, Earth systems and philosophy without confusing analogy with evidence.
 - Human responsibility: consider privacy, safety, consent and social impact.
 
-## 02 / Research programs {#programs}
+## 03 / Research programs
 
 ### ZERO / Language and machine intelligence
 **प्रज्ञा — Prajñā / inquiry into intelligence**
@@ -48,16 +73,18 @@ Nepali-first language technology, low-resource NLP, tokenization, model architec
 ### GAIA / Earth, environment and knowledge systems
 **पृथ्वी — Pṛthvī / Earth**
 
-Geospatial data, environmental information, structured knowledge, public-interest datasets and systems for understanding interconnected Earth processes. Current open work includes Nepal geospatial validation, open-data tooling and structured disaster-data resources. These are not claims of a complete Earth-observation or climate-science platform.
+Geospatial data, environmental information, structured knowledge, public-interest datasets and systems for understanding interconnected Earth processes. Current open work includes Nepal geospatial validation, open-data tooling and structured disaster-data resources.
 
 ### ANIMA / Life, cognition and interaction
 **जीवन — Jīvana / life**
 
-Intelligent interaction, adaptive systems, human-facing AI, computational approaches to cognition and exploratory connections to biological systems. This is a long-horizon research direction, not a claim of a validated biological or brain simulation.
+Intelligent interaction, adaptive systems, human-facing AI, computational approaches to cognition and exploratory connections to biological systems. This is a long-horizon research direction.
 
-## 03 / Scientific lenses {#scientific-lenses}
+## 04 / Scientific lenses
 
 We use scientific disciplines as sources of questions, models and methods. A visual analogy is not a scientific result; each project must establish its own evidence.
+
+> **Scope.** Diagrams and equations are schematic study material, not descriptions of a specific ZERO model. We do not claim a validated biological or brain simulation, a complete Earth-observation or climate platform, or quantum hardware or advantage.
 
 ### A. Neural computation and information
 
@@ -70,42 +97,36 @@ Areas of inquiry:
 - Agent runtimes, memory, tool interfaces and control.
 - Model evaluation, robustness and interpretability.
 
-\[
+$$
 h=\sigma(Wx+b), \qquad \hat{y}=f_\theta(x)
-\]
-\[
+$$
+$$
 H(X)=-\sum_x p(x)\log p(x)
-\]
-
-These are general mathematical forms, not a description of one specific ZERO model.
+$$
 
 ### B. Mathematics, physics and formal systems
 
-<p align="center"><img src="assets/math-and-physics.svg" alt="Mathematical and physics notation board" width="100%"/></p>
+<p align="center"><img src="assets/math-and-physics.svg" alt="Binary entropy curve and gradient descent steps" width="100%"/></p>
 
 Learning and research lenses include linear algebra, probability, optimization, dynamical systems, complex networks, statistical mechanics, information theory, quantum theory and formal methods.
 
-\[
+$$
 \theta^*=\arg\min_\theta \mathcal{L}(\theta)
-\]
-\[
+$$
+$$
 i\hbar\frac{\partial\psi}{\partial t}=\hat{H}\psi,
 \qquad P(x)=|\psi(x)|^2
-\]
-
-Quantum notation is included as scientific study material. ZERO AI LAB is not claiming quantum hardware, a quantum-computing program or quantum advantage.
+$$
 
 ### C. Biology, life and complex systems
 
-<p align="center"><img src="assets/life-matter.svg" alt="Conceptual DNA, cell and quantum orbital illustrations" width="100%"/></p>
+<p align="center"><img src="assets/life-matter.svg" alt="Schematic comparison of lattice and hub-and-spoke networks" width="100%"/></p>
 
 Questions that motivate this lens:
 - How do networks of simple units produce complex behaviour?
 - What can biological organization teach us about distributed systems?
 - How should computational models represent uncertainty and adaptation?
 - Where are the limits of analogies between neural computation and biological brains?
-
-Artwork is schematic and educational, not to scale, not a biological dataset and not evidence of a validated simulation.
 
 ### D. Language, civilization and contemplative knowledge
 
@@ -123,58 +144,13 @@ We also draw intellectual inspiration from Sanskrit literature, mathematical his
 
 These are context-sensitive concepts, not claims that ancient philosophy already contained modern AI, neuroscience or quantum mechanics.
 
-## 04 / Research architecture
+## 05 / Research architecture
 
-```mermaid
-flowchart TB
-  R[ZERO AI LAB]
-  R --> Z[ZERO · Language intelligence]
-  R --> G[GAIA · Earth & knowledge]
-  R --> A[ANIMA · Life & interaction]
-  Z --> S[Shared research infrastructure]
-  G --> S
-  A --> S
-  S --> D[Data & provenance]
-  S --> E[Evaluation & reproducibility]
-  S --> C[Compute & engineering]
-  S --> O[Open-source tools]
-```
+<p align="center"><img src="assets/research-architecture.svg" alt="ZERO AI Lab conceptual research map" width="100%"/></p>
 
 This is a conceptual map, not a claim that every component is integrated or deployed.
 
-## 05 / Open research portfolio {#portfolio}
-
-Project maturity varies. Visit each repository for its scope, dependencies and actual implementation status.
-
-### Language intelligence, AI and developer tooling
-
-| Project | Research / engineering focus |
-|---|---|
-| [ZERO-AGENTIC](https://github.com/ZEROAILAB/ZERO-AGENTIC) | Experimental model-directed agent harness, runtime foundations, capability policy and inspectable sessions. |
-| [ZERO Nepali Tokenizer](https://github.com/ZEROAILAB/zero-nepali-tokenizer) | Tokenization experiments for Nepali and language-model research. |
-| [ZERO-1B](https://github.com/ZEROAILAB/ZERO-1B) | Early research scaffold for a 1-billion-parameter language model. |
-| [Nepali NLP Bench](https://github.com/ZEROAILAB/nepali-nlp-bench) | Reproducible evaluation resources for Nepali NLP. |
-| [Nepali OCR](https://github.com/ZEROAILAB/nepali-ocr) | Dataset validation and evaluation utilities for Nepali OCR research. |
-| [Nepali DevKit](https://github.com/ZEROAILAB/nepali-devkit) | Developer toolkit for Nepali-language software. |
-
-### Earth, data and knowledge infrastructure
-
-| Project | Research / engineering focus |
-|---|---|
-| [Nepal GeoData](https://github.com/ZEROAILAB/nepal-geodata) | Open geospatial validation tools and GIS workflows for Nepal. |
-| [Nepal Open Data](https://github.com/ZEROAILAB/nepal-open-data) | Dataset catalogue, validation and discovery tools. |
-| [Nepal Disaster Data](https://github.com/ZEROAILAB/nepal-disaster-data) | Structured disaster-event data validation and provenance tools. |
-| [ZERO Nepal Encyclopedia](https://github.com/ZEROAILAB/zero-nepal-encyclopedia) | Foundation for curated, multilingual knowledge about Nepal. |
-
-### Learning and community infrastructure
-
-| Project | Research / engineering focus |
-|---|---|
-| [Nepali Dev Docs](https://github.com/ZEROAILAB/nepali-dev-docs) | Bilingual technical documentation for developers in Nepal. |
-| [Nepal Offline Learn](https://github.com/ZEROAILAB/nepal-offline-learn) | Offline-first learning tools. |
-| [Awesome Nepal Dev](https://github.com/ZEROAILAB/awesome-nepal-dev) | Curated directory of Nepal's open-source and developer ecosystem. |
-
-## 06 / Research method {#method}
+## 06 / Research method
 
 We aim to make the path from idea to evidence visible:
 
@@ -211,7 +187,7 @@ See each repository for verified dependencies. We do not present every tool in t
 - Treat cultural, linguistic and philosophical sources with context and respect.
 - Build human oversight into systems that can affect people or real-world resources.
 
-## 09 / Collaboration {#collaboration}
+## 09 / Collaboration
 
 We welcome researchers, engineers, linguists, educators, students and open-source contributors interested in low-resource AI, Nepali NLP and speech, agent systems, evaluation, geospatial data, computational approaches to complex systems, accessible developer tools and offline learning.
 
